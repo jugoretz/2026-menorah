@@ -4,7 +4,7 @@
 
 https://youtu.be/b6OsfDGuAX0
 
-If you'd like, you can buy me a coffee: buymeacoffee.com/jugoretz
+If you'd like, you can buy me a coffee: https://buymeacoffee.com/jugoretz
 
 An ESP32-controlled, nine-candle electronic Chanukah menorah with illuminated candle bodies, independently flickering LED-filament flames, and softly changing RGBW light at the base of each flame.
 
