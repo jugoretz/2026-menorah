@@ -1,8 +1,10 @@
 # Electronic Chanukah Menorah
 
-<img width="3840" height="5120" alt="2026-12-02 16 54 19" src="https://github.com/user-attachments/assets/90667cd5-f593-42f6-8378-430ce7150855" />
+<img width="1200" height="688" alt="2026-12-02 16 54 19 copy" src="https://github.com/user-attachments/assets/b7a49a88-fc7b-4569-954d-bee72fe44f17" />
 
 https://youtu.be/b6OsfDGuAX0
+
+If you'd like, you can buy me a coffee: buymeacoffee.com/jugoretz
 
 An ESP32-controlled, nine-candle electronic Chanukah menorah with illuminated candle bodies, independently flickering LED-filament flames, and softly changing RGBW light at the base of each flame.
 
